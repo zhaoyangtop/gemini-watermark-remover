@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "阳哥水印移除器",
+  "version": "1.0.0",
+  "description": "阳哥专用 - 自动移除 Gemini AI 生成图像中的水印",
+  "author": "阳哥",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://gemini.google.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ],
+  "host_permissions": ["https://*.googleusercontent.com/*"]
+}
